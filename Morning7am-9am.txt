@@ -1,0 +1,7 @@
+1)Installed VS Code
+2)Installed Nodejs
+3)Installed Azure Data Studio
+4)Installed Git and created git repository
+5)Installed .NET in VS Code
+6)Installed all Extension in VS Code
+7)Done shell basics
